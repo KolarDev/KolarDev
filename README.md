@@ -1,117 +1,54 @@
-<!-- Hero -->
-<h1 align="center">Hi 👋, I'm Muhyideen Abdulbasit</h1>
+ <h1 align="center">Hi, I'm Muhyideen Abdulbasit</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3500&pause=1000&center=true&vCenter=true&width=850&lines=Software+Engineer;Backend+%26+Full-Stack+Developer;Building+Scalable+Web+Systems;Distributed+Systems+%7C+AI+Integration" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Software+Engineer;TypeScript+%26+Node.js;Python+%26+Django;Building+Scalable+Software;AI+%26+System+Design" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KolarDev&label=Profile+Views&style=flat-square" />
+  Software Engineer · Open to remote
 </p>
 
----
+I build production APIs, full-stack applications, multi-tenant SaaS platforms, and AI-powered solutions. Technical co-founder of [Edusmartix](https://edusmartix.com/).
 
-# 👨🏽‍💻 About Me
+## Tech Stack
 
-I'm a **Software Engineer** with experience designing and building scalable web applications across backend and frontend technologies.
-
-I enjoy building reliable systems, designing clean APIs, modelling efficient databases, and delivering software that is secure, maintainable, and easy to scale.
-
-My work spans backend development, full-stack applications, cloud deployment, AI integrations, and system architecture.
-
----
-
-# ⚒️ Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,nestjs,express,django,react,nextjs,postgres,mongodb,redis,docker,aws,linux,git,github&perline=6" />
-
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,nodejs,nestjs,express,django,fastapi,react,nextjs,postgres,mysql,mongodb,redis,docker,linux,githubactions,cloudflare&perline=7" alt="Technologies and tools" />
 </p>
 
----
+- **Languages:** TypeScript, JavaScript, Python, Rust
+- **Backend:** Node.js, NestJS, Express.js, Django, FastAPI
+- **Frontend:** React, Next.js
+- **Databases:** PostgreSQL, MySQL, MongoDB, Redis
+- **DevOps:** Docker, Linux, GitHub Actions, Caddy, Cloudflare
 
-# 🚀 What I'm Building
+## Featured Projects
 
-### 🏫 Edusmartix
+| Project | Description | Stack |
+|---|---|---|
+| [Edusmartix](https://edusmartix.com/) | Multi-tenant school management platform | NestJS, Next.js, PostgreSQL |
+| Payment Gateway | Payment processing with idempotency and state-machine lifecycle | NestJS, PostgreSQL, Prisma |
+| Tweet Audit | LLM-powered analysis of X/Twitter archives | TypeScript, Gemini API |
+| CompanyZero | AI agent backend with schema-validated actions | NestJS, Redis, BullMQ |
+| ExecGuard | Policy engine for validating shell commands | Rust, SQLite |
 
-A multi-tenant school management platform powering student management, examinations, CBT, payments, and school administration.
-
----
-
-### 🤖 AI-Powered Applications
-
-Building software that integrates modern AI capabilities into practical business workflows and developer tools.
-
----
-
-### ⚙️ Developer Tools & Automation
-
-Creating backend services, integrations, and automation tools that improve developer productivity and operational efficiency.
-
----
-
-# 🧠 Engineering Interests
-
-- Backend Engineering
-- Distributed Systems
-- System Design
-- API Design
-- Authentication & Authorization
-- Database Design
-- Multi-tenancy
-- Event-Driven Architecture
-- Background Jobs & Queues
-- Performance Optimization
-- Caching Strategies
-- AI Integration
-- Cloud Infrastructure
-
----
-
-# 📈 GitHub Analytics
+## 🤝 Connect With Me
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=KolarDev&show_icons=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=KolarDev&layout=compact"/>
+  <a href="https://kolar.pages.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/abdulbasit-muhyideen-8138a22a1">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/KolarDev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:muhyideenabdulbasit2@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=KolarDev"/>
-</p>
-
----
-
-# 💭 Engineering Principles
-
-> Build for reliability.
-
-> Keep solutions simple.
-
-> Design before implementation.
-
-> Optimize with data, not assumptions.
-
-> Write code that's easy to maintain.
-
----
-
-# 🤝 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/KolarDev">
-<img src="https://img.shields.io/badge/GitHub-KolarDev-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="mailto:muhyideenabdulbasit2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-<i>Building reliable software, one system at a time.</i>
+  <i>Building useful software. Solving real problems. Learning continuously.</i>
 </p>
