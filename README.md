@@ -8,7 +8,7 @@
   Software Engineer · Open to remote
 </p>
 
-I build production APIs, full-stack applications, multi-tenant SaaS platforms, and AI-powered solutions. Technical co-founder of [Edusmartix](https://edusmartix.com/).
+I build production APIs, full-stack applications, multi-tenant SaaS platforms, and AI-powered solutions. Technical co-founder of [Edusmartix](https://edusmartix.com/). SS-3VDRC9
 
 ## Tech Stack
 
